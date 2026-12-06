@@ -1,19 +1,12 @@
 {
-  "name": "UPSC 2027 Productivity Planner",
+  "name": "UPSC CSE 2027 Personal Planner",
   "short_name": "UPSC 2027",
-  "description": "Personal UPSC planner with focus timer, mistake log and daily study tracking.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#f3f6fa",
   "theme_color": "#102b46",
-  "orientation": "portrait",
   "icons": [
-    {
-      "src": "./icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
-    }
+    {"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
   ]
 }
